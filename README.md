@@ -7,3 +7,15 @@
 - Para publicar gratis: importa esta carpeta en Netlify o Vercel y usa `pnpm build` como comando de compilación.
 - Es un concepto de portafolio, no un sistema conectado a un negocio real ni listo para operar.
 - Adaptado sobre shadcn-admin, distribuido bajo MIT; conserva el archivo `LICENSE` y sus avisos originales.
+
+## Detalles de la demo
+
+- **Stack:** React + Vite + shadcn/ui + TanStack Router.
+- **Estilo:** identidad visual BuboLabs (petróleo, teal, ámbar y arena).
+- **Alcance:** concepto de portafolio con datos ficticios; no es un producto conectado a un negocio real ni listo para operar sin adaptación.
+- **Contacto BuboLabs:** https://bubolabs.dev · contacto@bubolabs.dev
+
+## Licencia y créditos
+
+- Plantilla original: shadcn-admin (Sat Naing), `LICENSE`, bajo licencia MIT.
+- Se conserva el archivo de licencia y el aviso de copyright original, como exige MIT. La adaptación, textos e imágenes de la demo son trabajo de BuboLabs sobre esa base.
