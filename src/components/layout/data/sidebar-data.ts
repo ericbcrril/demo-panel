@@ -1,7 +1,4 @@
-import {
-  LayoutDashboard,
-  Command,
-} from 'lucide-react'
+import { LayoutDashboard, UtensilsCrossed } from 'lucide-react'
 import { type SidebarData } from '../types'
 
 export const sidebarData: SidebarData = {
@@ -13,7 +10,7 @@ export const sidebarData: SidebarData = {
   teams: [
     {
       name: 'La Cocina de Rosa',
-      logo: Command,
+      logo: UtensilsCrossed,
       plan: 'Panel de negocio · Demo',
     },
   ],

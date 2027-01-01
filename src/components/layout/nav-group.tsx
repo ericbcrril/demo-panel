@@ -69,6 +69,7 @@ function SidebarMenuLink({ item, href }: { item: NavLink; href: string }) {
       <SidebarMenuButton
         asChild
         isActive={checkIsActive(href, item)}
+        size='lg'
         tooltip={item.title}
       >
         <Link to={item.url} onClick={() => setOpenMobile(false)}>

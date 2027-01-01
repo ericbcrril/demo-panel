@@ -10,31 +10,36 @@ const data = [
   { name: 'Dom', total: 1000 },
 ]
 
-export function Overview() {
+export function Overview({
+  additionalSales = 0,
+}: {
+  additionalSales?: number
+}) {
+  const chartData = data.map((day, index) =>
+    index === data.length - 1
+      ? { ...day, total: day.total + additionalSales }
+      : day
+  )
+
   return (
-    <ResponsiveContainer width='100%' height={350}>
-      <BarChart data={data}>
+    <ResponsiveContainer width='100%' height={290}>
+      <BarChart data={chartData}>
         <XAxis
           dataKey='name'
-          stroke='#888888'
+          stroke='#496769'
           fontSize={12}
           tickLine={false}
           axisLine={false}
         />
         <YAxis
           direction='ltr'
-          stroke='#888888'
+          stroke='#496769'
           fontSize={12}
           tickLine={false}
           axisLine={false}
           tickFormatter={(value) => `$${value}`}
         />
-        <Bar
-          dataKey='total'
-          fill='currentColor'
-          radius={[4, 4, 0, 0]}
-          className='fill-primary'
-        />
+        <Bar dataKey='total' fill='#0F766E' radius={[4, 4, 0, 0]} />
       </BarChart>
     </ResponsiveContainer>
   )
